@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { WhatsAppCTA } from "./whatsapp-button"
+import { BuyButton } from "./buy-button"
 
 export function FinalCTASection() {
   return (
@@ -24,9 +24,9 @@ export function FinalCTASection() {
           Fale direto com a gente no WhatsApp.
         </p>
         <div className="mt-10">
-          <WhatsAppCTA size="lg">
-            FALE CONOSCO E RECEBA HOJE!
-          </WhatsAppCTA>
+          <BuyButton size="lg">
+            COMPRAR AGORA
+          </BuyButton>
         </div>
       </div>
     </section>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { BuyButton } from "./buy-button";
 
 const features = [
   {
@@ -67,6 +68,11 @@ export function ProductSection() {
               sizes="(max-width: 768px) 100vw, 33vw"
             />
           </div>
+        </div>
+
+        {/* Buy Button */}
+        <div className="mb-16 flex justify-center">
+          <BuyButton size="lg">COMPRAR AGORA</BuyButton>
         </div>
 
         {/* Features Grid */}

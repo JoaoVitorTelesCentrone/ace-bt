@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { WhatsAppCTA } from "./whatsapp-button"
+import { BuyButton } from "./buy-button"
 
 export function HeroSection() {
   return (
@@ -34,7 +35,7 @@ export function HeroSection() {
               Qualidade original pelo melhor preco do mercado.
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <WhatsAppCTA size="lg">GARANTA O SEU AGORA!</WhatsAppCTA>
+              <BuyButton size="lg">COMPRAR AGORA</BuyButton>
             </div>
             <div className="mt-8 flex items-center gap-6 text-sm text-muted-foreground">
               <div className="flex items-center gap-2">

@@ -6,7 +6,10 @@
       "Bash(npm:*)",
       "Bash(pnpm remove:*)",
       "Bash(pnpm dev:*)",
-      "Bash(taskkill:*)"
+      "Bash(taskkill:*)",
+      "Bash(pnpm add:*)",
+      "Bash(if not exist \"C:\\\\Projects\\\\ace-bt\\\\app\\\\api\\\\checkout\" mkdir \"C:\\\\Projects\\\\ace-bt\\\\app\\\\api\\\\checkout\")",
+      "Bash(pnpm build:*)"
     ]
   }
 }
